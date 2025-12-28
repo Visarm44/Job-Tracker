@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=JobTracker
+Exec=JobTracker
+Icon=jobtracker
+Categories=Office;
+Terminal=false
